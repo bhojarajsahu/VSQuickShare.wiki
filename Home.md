@@ -6,3 +6,5 @@ Try it and don't forget to share your comments and feedback.
 http://www.lazzycoder.com/
 
 Feedback: support@lazzycoder.com
+
+App Download: https://marketplace.visualstudio.com/items?itemName=BhojarajSahu.VSQuickShare
